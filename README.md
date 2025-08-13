@@ -1,4 +1,4 @@
-# FullStackApp
+# FullStackApp: Code Challenge
 
 A full-stack coding challenge generator built with React (frontend) and FastAPI (backend). Users can sign in, generate coding challenges of varying difficulty, and view their challenge history. Challenge generation is powered by OpenAI.
 
